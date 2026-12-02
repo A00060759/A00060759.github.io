@@ -93,3 +93,13 @@ a:hover {
   background-color: rgb(9, 161, 161);
   font-size: 18px;
 }
+
+#contact_form{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+textarea {
+  resize: none;
+}
